@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construcciones y Remodelaciones</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Inicio -->
+  <header>
+    <h1>Construcción y Remodelación Profesional</h1>
+    <p>Calidad, confianza y experiencia a tu servicio</p>
+    <button onclick="scrollToCotizacion()">Solicita tu cotización</button>
+  </header>
+
+  <!-- Servicios -->
+  <section>
+    <h2>Servicios</h2>
+    <div class="servicios">
+      <div class="servicio">
+        <h3>Construcción</h3>
+        <p>Obras nuevas, ampliaciones y estructuras resistentes.</p>
+      </div>
+      <div class="servicio">
+        <h3>Remodelación</h3>
+        <p>Transformamos tus espacios: cocinas, baños, interiores y exteriores.</p>
+      </div>
+      <div class="servicio">
+        <h3>Instalaciones</h3>
+        <p>Electricidad, plomería y acabados de alta calidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section>
+    <h2>Galería de Proyectos</h2>
+    <div class="galeria">
+      <img src="img/proyecto1.jpg" alt="Proyecto 1">
+      <img src="img/proyecto2.jpg" alt="Proyecto 2">
+      <img src="img/proyecto3.jpg" alt="Proyecto 3">
+      <img src="img/proyecto4.jpg" alt="Proyecto 4">
+    </div>
+  </section>
+
+  <!-- Cotización -->
+  <section id="cotizacion">
+    <h2>Solicita tu Cotización</h2>
+    <form action="mailto:tu-correo@ejemplo.com" method="POST" enctype="text/plain">
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo" required>
+      <input type="tel" name="telefono" placeholder="Tu teléfono" required>
+      <textarea name="mensaje" rows="5" placeholder="Describe el trabajo que necesitas" required></textarea>
+      <button type="submit">Enviar Cotización</button>
+    </form>
+  </section>
+
+  <!-- Contacto -->
+  <footer>
+    <p>📞 Tel: +52 55 1234 5678 | 📧 correo@ejemplo.com</p>
+    <p><a href="https://wa.me/5215512345678" target="_blank">💬 Contáctanos por WhatsApp</a></p>
+    <p>&copy; 2025 Construcciones y Remodelaciones</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
